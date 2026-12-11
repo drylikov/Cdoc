@@ -160,7 +160,6 @@
 
 
 
-
 #include "config.h"
 #include <clang-c/Index.h>
 #include <stdio.h>
